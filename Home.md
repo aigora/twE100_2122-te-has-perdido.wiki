@@ -31,3 +31,6 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 
 ### Encontraste la salida
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/encontraste_la_salida.png)
+
+### Si desea volver a jugar
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/volver_a_jugar.png)
