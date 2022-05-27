@@ -23,6 +23,9 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 (0)Salir del juego.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_inicio.png)
 
+### Información sobre el laberinto
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/informacion.png)
+
 ### Registrarse o iniciar sesión
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
 
@@ -47,6 +50,3 @@ Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a
 
 ### Estadísticas de los jugadores
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/estadisticas.png)
-
-### Información sobre el laberinto
-![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/informacion.png)
