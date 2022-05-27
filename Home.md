@@ -25,3 +25,6 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 
 ### Registrarse o iniciar sesión
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
+
+### Menú de laberintos
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_laberintos.png)
