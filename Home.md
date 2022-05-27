@@ -27,6 +27,7 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/informacion.png)
 
 ### Registrarse o iniciar sesión
+Antes de empezar a jugar debes registrarte, para ello simplemente debes introducir un nombre y generar una contraseña. Después de generar la contraseña deberás iniciar sesión con la misma, para empezar a jugar y para volver a hacerlo después de completar un laberinto.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
 
 ### Menú de laberintos
