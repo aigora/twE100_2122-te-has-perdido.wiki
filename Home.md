@@ -24,10 +24,13 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_inicio.png)
 
 ### Información sobre el laberinto
+Si seleccionamos Información, nos aparece en pantalla toda la información sobre el uso del programa, y los principales controles para movernos por los laberintos. Además nos indica que podemos encontrarnos pistas a lo largo de los laberinto y que se indican con los caracteres '?' y '!'.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/informacion.png)
 
 ### Registrarse o iniciar sesión
 Antes de empezar a jugar debes registrarte, para ello simplemente debes introducir un nombre y generar una contraseña. Después de generar la contraseña deberás iniciar sesión con la misma, para empezar a jugar y para volver a hacerlo después de completar un laberinto.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
 
 ### Menú de laberintos
@@ -37,6 +40,7 @@ Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a
 ### Encontraste la salida
 Nos movemos por el laberinto pulsando las teclas w, a, s, d (minúsculas o mayúsculas), y si vemos una 'S' ahí se encuentra la salida. Vamos hacia ella, y a salir del laberinto nos aparece la indicación "Encontraste la salida!!" y el número de movimientos que hemos necesitado para salir del laberinto. 
 Además el programa nos pregunta si queremos volver a jugar.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/encontraste_la_salida.png)
 
 ### Si desea volver a jugar
