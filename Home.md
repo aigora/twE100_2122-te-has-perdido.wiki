@@ -27,6 +27,7 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
 
 ### Menú de laberintos
+Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a los tres laberintos y elegir el que prefiramos.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_laberintos.png)
 
 ### Encontraste la salida
