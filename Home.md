@@ -13,6 +13,7 @@ Nuestra idea para este trabajo era crear un juego simple y divertido, pero que t
 ## Funcionamiento del programa
 ### Menú de inicio
 Al iniciar el programa nos aparece en pantalla el menú principal del programa con cuatro opciones:
+
 (1)Iniciar sesión o registrarse, sin este paso no se podrá jugar.
 
 (2)Estadísticas de todos los jugadores. Siempre que juegues tus estadísticas quedarán reflejadas en este apartado.
