@@ -43,3 +43,6 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 
 ### No volver a jugar
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/no_volver_a_jugar.png)
+
+### Estadísticas de los jugadores
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/estadisticas.png)
