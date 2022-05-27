@@ -60,4 +60,6 @@ Una vez te rindes o encuentras la salida del laberinto, aparece un menú que te 
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/no_volver_a_jugar.png)
 
 ### Estadísticas de los jugadores
+En estadísticas nos aparecerá una lista con todos los jugadores y sus mejores resultados en cada uno de los laberintos, es decir, el menor número de movimientos en cada laberinto. Si no han jugado todavía a alguno de los laberintos el número de movimiento en ese laberinto es 10000.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/estadisticas.png)
