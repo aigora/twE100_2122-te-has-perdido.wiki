@@ -44,6 +44,8 @@ Además el programa nos pregunta si queremos volver a jugar.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/encontraste_la_salida.png)
 
 ### Si desea volver a jugar
+Una vez te rindes o encuentras la salida del laberinto, aparece un menú que te pregunta si quieres volver a jugar. Si decides volver a jugar, regresarás al menú de selección de laberintos, introduciendo otra vez tu contraseña.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/volver_a_jugar.png)
 
 ### Pistas
@@ -52,10 +54,12 @@ A medida que avanzamos dentro del laberinto nos encontraremos pistas que nos ayu
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/pistas.png)
 
 ### Si nos rendimos
+Si mientras estás dentro del laberinto decides rendirte, puedes escribir 0 para que así termine la partida. Después de esto aparecerá la opción de volver a jugar
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/nos_rendimos.png)
 
 ### No volver a jugar
-Una vez te rindes o encuentras la salida del laberinto, aparece un menú que te pregunta si quieres volver a jugar. Si dices que si, vuelves a la selección de laberintos, mientras que si dices que no, vuelves al menú principal.
+En el caso en el que al terminar decidas no volver a jugar, volverás al menú principal.
 
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/no_volver_a_jugar.png)
 
