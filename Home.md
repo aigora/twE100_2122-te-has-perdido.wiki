@@ -46,3 +46,6 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 
 ### Estadísticas de los jugadores
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/estadisticas.png)
+
+### Información sobre el laberinto
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/informacion.png)
