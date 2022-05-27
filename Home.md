@@ -23,3 +23,5 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 (0)Salir del juego.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_inicio.png)
 
+### Registrarse o iniciar sesión
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/registrarse_iniciarseion.png)
