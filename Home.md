@@ -37,3 +37,6 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 
 ### Pistas
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/pistas.png)
+
+### Si nos rendimos
+![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/nos_rendimos.png)
