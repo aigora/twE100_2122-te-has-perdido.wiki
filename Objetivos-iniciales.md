@@ -1,1 +1,0 @@
-Nuestra idea para este trabajo era crear un juego simple y divertido, pero que también tuviese complejidad si el jugador la demandaba. Es por eso que decidimos hacer una interfaz muy minimalista, con unos controles muy simples, y que tuviera diferentes niveles de dificultad para que así el mismo juego se adaptase a la situación en la que el usuario decide jugarlo.
