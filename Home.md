@@ -35,6 +35,8 @@ Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_laberintos.png)
 
 ### Encontraste la salida
+Nos movemos por el laberinto pulsando las teclas w, a, s, d (minúsculas o mayúsculas), y si vemos una 'S' ahí se encuentra la salida. Vamos hacia ella, y a salir del laberinto nos aparece la indicación "Encontraste la salida!!" y el número de movimientos que hemos necesitado para salir del laberinto. 
+Además el programa nos pregunta si queremos volver a jugar.
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/encontraste_la_salida.png)
 
 ### Si desea volver a jugar
