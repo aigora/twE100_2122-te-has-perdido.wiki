@@ -21,6 +21,7 @@ Al iniciar el programa nos aparece en pantalla el menú principal del programa c
 * (3)Información. Aquí se refleja la información básica del laberinto, como los controles del juego.
 
 * (0)Salir del juego.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_inicio.png)
 
 ### Información sobre el laberinto
@@ -35,6 +36,7 @@ Antes de empezar a jugar debes registrarte, para ello simplemente debes introduc
 
 ### Menú de laberintos
 Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a los tres laberintos y elegir el que prefiramos. El nivel 1 será el fácil, el 2 el normal y el 3 el difícil.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/menu_laberintos.png)
 
 ### Encontraste la salida
