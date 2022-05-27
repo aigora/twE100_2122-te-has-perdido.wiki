@@ -41,6 +41,8 @@ Una vez nos hemos registrado o iniciado sesión correctamente podremos acceder a
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/volver_a_jugar.png)
 
 ### Pistas
+A medida que avanzamos dentro del laberinto nos encontraremos pistas que nos ayudaran a encontrar la salida, estando estas representadas por interrogaciones y exclamaciones. Las interrogaciones denotan que todavía estamos lejos de la salida, mientras que las exclamaciones están más próximas, lo cual es una pista en si. Cuando te cruces una pista aparecerá una notificación dando la información.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/pistas.png)
 
 ### Si nos rendimos
