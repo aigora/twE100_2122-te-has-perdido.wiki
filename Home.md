@@ -55,6 +55,8 @@ A medida que avanzamos dentro del laberinto nos encontraremos pistas que nos ayu
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/nos_rendimos.png)
 
 ### No volver a jugar
+Una vez te rindes o encuentras la salida del laberinto, aparece un menú que te pregunta si quieres volver a jugar. Si dices que si, vuelves a la selección de laberintos, mientras que si dices que no, vuelves al menú principal.
+
 ![](https://github.com/aigora/twE100_2122-te-has-perdido/blob/master/Images/no_volver_a_jugar.png)
 
 ### Estadísticas de los jugadores
